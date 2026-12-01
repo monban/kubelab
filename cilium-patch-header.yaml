@@ -1,0 +1,12 @@
+apiVersion: v1alpha1
+kind: KubeInlineManifestConfig
+name: cilium
+manifest: |
+  ---
+  # Source: cilium/templates/cilium-agent/serviceaccount.yaml
+  apiVersion: v1
+  kind: ServiceAccount
+  metadata:
+    name: "cilium"
+    namespace: kube-system
+  ---
